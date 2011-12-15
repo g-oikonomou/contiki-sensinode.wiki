@@ -22,4 +22,4 @@ In order to use ether of these ports, you need the following:
 * Software to program your devices
 * Python
 
-[Next: Prepare your system][prepare]
+[Next: Prepare your system][Prepare-your-System]
