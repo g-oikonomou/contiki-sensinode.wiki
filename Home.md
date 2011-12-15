@@ -1,1 +1,25 @@
-Welcome to the contiki-sensinode wiki!
+This repository hosts two ports of the [Contiki](http://www.contiki-os.org/) Embedded Operating System
+
+* [Loughborough University's Sensinode/cc2430 port](http://nets-www.lboro.ac.uk/george/contiki-sensinode/). This port actively supports N601 NanoRouters and N740 NanoSensors. Support for older models (e.g. N711) is also there but may be bugged.
+* A port Texas Instruments cc2530 Development Kit. This currently supports SmartRF 05 Eval. Board revision 1.8 with a cc2530 evaluation module. Support for cc2531 USB sticks is imminent.
+
+Both ports boast support for uIPv6 with RPL. All those devices are equipped with TI/Chipcon SoCs. The micros on the cc2430 and cc2530 are both 8051 derivatives, so we use the Small Device C Compiler to build embedded images. Both ports provide solid support for code banking with SDCC, allowing us to build images with a code size of up to 128KB for the sensinodes and 256KB for cc2530s.
+
+## Branches
+This repository hosts the following branches:
+
+ * master: This tracks master from the Contiki Sourceforge repo
+ * sensinode: Sensinode port
+ * cc2530: cc2530 port
+
+sensinode and cc2530 will soon get merged into a single branch.
+
+## Requirements
+
+In order to use ether of these ports, you need the following:
+
+* The Small Device C Compiler. You must build this from sources, otherwise you won't be able to build correct images.
+* Software to program your devices
+* Python
+
+[Next: Prepare your system][prepare]
