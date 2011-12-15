@@ -34,4 +34,4 @@ You now have a working compiler and libraries. The sdcc executable might be outs
 
 The list of supported ports appears after the : and before the version number. If you build everything this message will be a lot longer.
 
-[Next: Download Contiki](wiki/Download-Contiki)
+[Next: Download Contiki](Download-Contiki)
