@@ -14,12 +14,44 @@ This repository hosts the following branches:
 
 sensinode and cc2530 will soon get merged into a single branch.
 
-## Requirements
+## Driver Status
+The following drivers have been implemented and tested:
 
-In order to use ether of these ports, you need the following:
+### Sensinode
 
-* The Small Device C Compiler. You must build this from sources, otherwise you won't be able to build correct images.
-* Software to program your devices
-* Python
+* UART
+* cc2430 RF
+* LEDs
+* Contiki Clock uses the Sleep Timer on the SoC
+* Contiki rtimers use Timer 1 on the SoC
+* watchdog
+* H/W RNG
+* ADC for the builtin sensors: VDD and Temperature
+
+### N740 NanoSensors
+* Buttons
+* ADC for additional sensors: 3-axis Accelerometer, Light Sensor, Battery Sensor
+* Numonyx M25P16 serial flash
+ 
+### cc2530
+
+* UART
+* cc2530 RF
+* SmartRF button
+* SmartRF LEDs
+* Contiki Clock uses the Sleep Timer on the SoC
+* Contiki rtimers use Timer 1 on the SoC
+* watchdog
+* H/W RNG
+* ADC for the builtin sensors: VDD and Temperature
+
+## How you can Help
+If you want to contribute to this porting effort, here's a list of things you might want to look into:
+
+* Testing and bug reporting
+* cc2530 Drivers:
+  * SmartRF LCD
+  * SmartRF joystick
+  * SmartRF serial flash
 
 [Next: Prepare your system](wiki/Prepare-your-System)
