@@ -1,1 +1,35 @@
-Download, hack and build SDCC for your system
+In order to compile contiki, you need a version of the SDCC compiler. Unfortunately, the binary packages don't contain all the libraries we need so you will have to compile SDCC from sources.
+
+Information on this page has been tested on Ubuntu and on Mac OS X. Things should work on Cygwin but may require some tweaking.
+
+Before anything else, make sure you don't have a pre-installed version from the Ubuntu archive!
+
+Make sure you have the following installed:
+
+* gcc
+* flex
+* bison
+* libboost-graph-dev
+* Python
+* srecord (cc2530 only)
+
+SDCC supports various device types. You can compile it with support for all of them or only some. The port of interest to us is the mcs51. Disabling all other ports will make the compile considerably faster.
+
+ * Recommended SDCC revision: 7000
+ * Download the recommended revision from the SDCC svn (replace [rev] with the number above):
+`svn co -r [rev] https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc`.
+ * cd into the extracted directory. This will be called `sdcc`
+ * Now you need to hack sdcc a bit, in order to get correct library versions and in order for the bank allocator to work. Download [this patch](http://nets-www.lboro.ac.uk/george/contiki-sensinode/contiki-sdcc-rev-7000.patch) and save it to the sdcc directory.
+ * Patch sdcc: `patch -p0 < contiki-sdcc-rev-7000.patch`
+  * If the patch fails to apply, you have a wrong version of SDCC sources.
+ * Run `./configure --disable-gbz80-port --disable-z80-port --disable-ds390-port --disable-ds400-port --disable-pic14-port --disable-pic16-port --disable-hc08-port --disable-r2k-port --disable-z180-port`
+  * If you don't have root access you will probably want to change the installation directory. You can do that with the `--prefix=dir` option of the `./configure` stage.
+  * If you get any errors about missing packages, fix them.
+ * `make`
+ * `make install` as root or with sudo
+
+You now have a working compiler and libraries. The sdcc executable might be outside the PATH, depending where you installed it. Try running `sdcc -v` and see if it's in the PATH. If not, add it. If sdcc is in the PATH and you have compiled excluding unused ports, `sdcc -v` will show you something like this:
+
+`SDCC : mcs51 3.0.6 #7000 (Nov  1 2011) (Linux)`
+
+The list of supported ports appears after the : and before the version number. If you build everything this message will be a lot longer.
