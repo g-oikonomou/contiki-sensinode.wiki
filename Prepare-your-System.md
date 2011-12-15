@@ -19,7 +19,7 @@ SDCC supports various device types. You can compile it with support for all of t
  * Download the recommended revision from the SDCC svn (replace [rev] with the number above):
 `svn co -r [rev] https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc`.
  * cd into the extracted directory. This will be called `sdcc`
- * Now you need to hack sdcc a bit, in order to get correct library versions and in order for the bank allocator to work. Download [this patch](http://nets-www.lboro.ac.uk/george/contiki-sensinode/contiki-sdcc-rev-7000.patch) and save it to the sdcc directory.
+ * Now you need to hack sdcc a bit, in order to get correct library versions. Download [this patch](http://nets-www.lboro.ac.uk/george/contiki-sensinode/contiki-sdcc-rev-7000.patch) and save it to the sdcc directory.
  * Patch sdcc: `patch -p0 < contiki-sdcc-rev-7000.patch`
   * If the patch fails to apply, you have a wrong version of SDCC sources.
  * Run `./configure --disable-gbz80-port --disable-z80-port --disable-ds390-port --disable-ds400-port --disable-pic14-port --disable-pic16-port --disable-hc08-port --disable-r2k-port --disable-z180-port`
@@ -33,3 +33,5 @@ You now have a working compiler and libraries. The sdcc executable might be outs
 `SDCC : mcs51 3.0.6 #7000 (Nov  1 2011) (Linux)`
 
 The list of supported ports appears after the : and before the version number. If you build everything this message will be a lot longer.
+
+[Next: Download Contiki](wiki/Download-Contiki)
