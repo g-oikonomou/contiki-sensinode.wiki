@@ -1,7 +1,14 @@
 When building an image without banking, things are very straightforward. If your image is too large (> 64KB), the linker will throw an error.
 
 However, when building images with banking, the linker is somewhat oblivious. It can not detect bank overflows - this is your responsibility. When the build finishes, you will see some informative output, aiming to help you detect image anomalies before programming your device with a potentially broken firmware.
- 
+
+More information about code banking can be found in:
+
+ * The [[SDCC manual|http://sdcc.sourceforge.net/doc/sdccman.pdf]]. Look for the section entitled 'Bankswitching'.
+ * Section 2.2.2 'CPU Memory Space' of the 'CC253x/4x User Guide (Rev. B)' (Literature Number: SWRU191B April 2009–Revised September 2010)
+ * Section 11.2.2 'CPU Memory Space' of the 'CC2430 Data Sheet (rev. 2.1)' (Literature Number: SWRS036F)
+
+
 ## Code Segment Sizes and memory footprint
 
 The very last output of your build will look something like that:
