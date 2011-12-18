@@ -53,6 +53,7 @@ When the allocator runs, it will throw the following output (numbers will obviou
 	  BANK2  32768  32761
 	  BANK3  32768  18220
 ```
+
 The line starting with `Preallocations` lists the number of bytes that can not or may not be moved around. For example, standard libraries and files containing ISRs must reside in the HOME segment. The lines following `Segment - max - alloc` are of high importance. The last column will list how many bytes should be in each segment after the build is finished. The values listed here MUST be identical to the values reported under `Decimal` at the end of the build output. Compare the target allocation listed above with the final segment sizes at the start of this article and see how the respective values are exact matches.
 
 If you spot any differences, make sure you have followed the instructions on how to build SDCC. If you are confident that your SDCC is patched and you are still getting differences, you are likely looking at a bug in the allocator. Please contact me with details.

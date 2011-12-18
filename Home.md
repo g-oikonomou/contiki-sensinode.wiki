@@ -1,7 +1,7 @@
 This repository hosts two ports of the [Contiki](http://www.contiki-os.org/) Embedded Operating System.
 
 * [Loughborough University's Sensinode/cc2430 port](http://nets-www.lboro.ac.uk/george/contiki-sensinode/). This port actively supports N601 NanoRouters and N740 NanoSensors. Support for older models (e.g. N711) is also there but may be bugged.
-* A port Texas Instruments cc2530 Development Kit. This currently supports SmartRF 05 Eval. Board revision 1.8 with a cc2530 evaluation module. Support for cc2531 USB sticks is imminent.
+* A port for the Texas Instruments cc2530 Development Kit. This currently supports SmartRF 05 Eval. Board revision 1.8 with a cc2530 evaluation module. Support for cc2531 USB sticks is imminent.
 
 The port for cc2530 devices would have been impossible without direct support from TI who provided the kit. Many thanks to them.
 
@@ -14,6 +14,8 @@ This repository hosts the following branches:
  * **cc-ports**: Branch hosting all ports for cc2x30-based devices. This includes cc2530 and Sensinode. This is the default branch. 
  * **sensinode**: Sensinode port (Former default branch. Once branch cc-ports goes live, this one will freeze)
  * **cc2530**: cc2530 port (Once branch cc-ports goes live, this one will freeze)
+
+The repository also hosts branch **uip6-mcast**. This implementation extends Contiki's uIPv6 engine to provide multicast support.
 
 ## Driver Status
 The following drivers have been implemented and tested:
