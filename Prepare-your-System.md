@@ -15,18 +15,33 @@ Make sure you have the following installed:
 
 SDCC supports various device types. You can compile it with support for all of them or only some. The port of interest to us is the mcs51. Disabling all other ports will make the compile considerably faster.
 
- * Recommended SDCC revision: 7000
- * Download the recommended revision from the SDCC svn (replace [rev] with the number above):
+`Recent Tested SDCC revisions: 7100, 7000`
+
+ * Download a recommended revision from the SDCC svn (replace [rev] with one of the numbers above):
+
 `svn co -r [rev] https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc`.
- * cd into the extracted directory. This will be called `sdcc`
- * Now you need to hack sdcc a bit, in order to get correct library versions. Download [this patch](http://nets-www.lboro.ac.uk/george/contiki-sensinode/contiki-sdcc-rev-7000.patch) and save it to the sdcc directory.
- * Patch sdcc: `patch -p0 < contiki-sdcc-rev-7000.patch`
-  * If the patch fails to apply, you have a wrong version of SDCC sources.
- * Run `./configure --disable-gbz80-port --disable-z80-port --disable-ds390-port --disable-ds400-port --disable-pic14-port --disable-pic16-port --disable-hc08-port --disable-r2k-port --disable-z180-port`
-  * If you don't have root access you will probably want to change the installation directory. You can do that with the `--prefix=dir` option of the `./configure` stage.
-  * If you get any errors about missing packages, fix them.
- * `make`
- * `make install` as root or with sudo
+
+* cd into the extracted directory. This will be called `sdcc`
+* Now you need to hack sdcc's build system a bit, in order to get correct library versions.
+	* You can do this manually:  
+		* Edit `device/lib/incl.mk`.  
+		We need model-huge and model-large libraries. To instruct the build system to build model-huge libraries, find this line:  
+		`MODELS = small medium large`.  
+		Add `huge`. You may remove `small` and `medium` if you only use SDCC for contiki, but make sure you keep `large`. So your new line may end up looking like this:  
+		`MODELS = small large huge`.
+		* Edit `device/lib/Makefile.in`. Find this line:  
+		`TARGETS        += models small-mcs51-stack-auto`.  
+		Replace it with this:  
+		`TARGETS        += models model-mcs51-stack-auto`
+	* Or you can apply [this patch](contiki-sdcc.patch).
+		* Download and save it to the sdcc directory.
+		* Patch sdcc: `patch -p0 < contiki-sdcc.patch`
+* Run  
+	`./configure --disable-gbz80-port --disable-z80-port --disable-ds390-port --disable-ds400-port --disable-pic14-port --disable-pic16-port --disable-hc08-port --disable-r2k-port --disable-z180-port --disable-sdcdb --disable-ucsim`
+	* If you don't have root access you will probably want to change the installation directory. You can do that with the `--prefix=dir` option of the `./configure` stage.
+	* If you get any errors about missing packages, fix them.
+* `make`
+* `make install` as root or with sudo
 
 You now have a working compiler and libraries. The sdcc executable might be outside the PATH, depending where you installed it. Try running `sdcc -v` and see if it's in the PATH. If not, add it. If sdcc is in the PATH and you have compiled excluding unused ports, `sdcc -v` will show you something like this:
 
