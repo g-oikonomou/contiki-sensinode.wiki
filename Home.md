@@ -27,7 +27,7 @@ The following drivers have been implemented and tested:
 * LEDs
 * Contiki Clock uses the Sleep Timer on the SoC
 * Contiki rtimers use Timer 1 on the SoC
-* watchdog
+* Watchdog timer in watchdog mode
 * H/W RNG
 * ADC for the builtin sensors: VDD and Temperature
 
@@ -40,13 +40,19 @@ The following drivers have been implemented and tested:
 
 * UART
 * cc2530 RF
-* SmartRF button
-* SmartRF LEDs
 * Contiki Clock uses the Sleep Timer on the SoC
 * Contiki rtimers use Timer 1 on the SoC
-* watchdog
+* Watchdog timer in watchdog mode
 * H/W RNG
 * ADC for the builtin sensors: VDD and Temperature
+
+### SmartRF EB
+* Button 1
+* LEDs [1-3]
+
+### cc2531 USB Dongle
+ * Button 1
+ * LEDs 1 & 2
 
 ## How you can Help
 If you want to contribute to this porting effort, here's a list of things you might want to look into:
