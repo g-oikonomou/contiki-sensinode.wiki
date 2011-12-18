@@ -12,6 +12,7 @@ Make sure you have the following installed:
 * libboost-graph-dev
 * Python
 * srecord (cc2530 only)
+* If you want to run border routers on Mac OS X, you will also need [[TunTap|http://tuntaposx.sourceforge.net/]]
 
 SDCC supports various device types. You can compile it with support for all of them or only some. The port of interest to us is the mcs51. Disabling all other ports will make the compile considerably faster.
 
