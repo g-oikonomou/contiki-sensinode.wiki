@@ -6,7 +6,7 @@ With SDCC in place, you can now start using Contiki for your devices.
 ### Switch to the correct branch
 Make sure you have switched to the correct branch:
 `git checkout sensinode` or 
-`git checkout cc2530dk`
+`git checkout cc2530`
 
 ### Build an example
 Some existing examples can be found in `examples/sensinode` and in `examples/cc2530dk`. cd into the directory of your choice and run `make`.
