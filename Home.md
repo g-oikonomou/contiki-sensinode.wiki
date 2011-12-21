@@ -1,6 +1,6 @@
 This repository hosts two ports of the [Contiki](http://www.contiki-os.org/) Embedded Operating System.
 
-* [Loughborough University's Sensinode/cc2430 port](http://nets-www.lboro.ac.uk/george/contiki-sensinode/). This port actively supports N601 NanoRouters and N740 NanoSensors. Support for older models (e.g. N711) is also there but may be bugged.
+* [Loughborough University's Sensinode/cc2430 port](http://nets-www.lboro.ac.uk/george/contiki-sensinode/index.htm). This port actively supports N601 NanoRouters and N740 NanoSensors. Support for older models (e.g. N711) is also there but may be bugged.
 * A port for the Texas Instruments cc2530 Development Kit. This currently supports SmartRF 05 Eval. Board revision 1.8 with a cc2530 evaluation module. Support for cc2531 USB sticks is imminent.
 
 The port for cc2530 devices would have been impossible without direct support from TI who provided the kit. Many thanks to them.
