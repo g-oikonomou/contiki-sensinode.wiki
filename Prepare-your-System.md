@@ -20,7 +20,7 @@ SDCC supports various device types. You can compile it with support for all of t
 
  * Download a recommended revision from the SDCC svn (replace [rev] with one of the numbers above):
 
-`svn co -r [rev] https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc`.
+`svn co -r [rev] https://sdcc.svn.sourceforge.net/svnroot/sdcc/trunk/sdcc`
 
 * cd into the extracted directory. This will be called `sdcc`
 * Now you need to hack sdcc's build system a bit, in order to get correct library versions.
