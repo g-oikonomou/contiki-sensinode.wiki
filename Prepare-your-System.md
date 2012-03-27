@@ -16,7 +16,7 @@ Make sure you have the following installed:
 
 SDCC supports various device types. You can compile it with support for all of them or only some. The port of interest to us is the mcs51. Disabling all other ports will make the compile considerably faster.
 
-`Recent Tested SDCC revisions: 7100, 7000`
+`Recent Tested SDCC revisions: 7100`
 
  * Download a recommended revision from the SDCC svn (replace [rev] with one of the numbers above):
 
