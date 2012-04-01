@@ -1,3 +1,5 @@
+This guide is cloned on the [contiki wiki](http://www.sics.se/contiki/wiki/index.php/8051_REquirements). In case of conflicting information, the Contiki wiki wins. Please contact me and let me know about the issue.
+
 In order to compile contiki, you need a version of the SDCC compiler. Unfortunately, the binary packages don't contain all the libraries we need so you will have to compile SDCC from sources.
 
 Information on this page has been tested on Ubuntu and on Mac OS X. Things should work on Cygwin but may require some tweaking.
