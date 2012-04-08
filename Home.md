@@ -7,7 +7,7 @@ The port for cc2530 devices would have been impossible without direct support fr
 
 Both ports boast support for uIPv6 with RPL. All those devices are equipped with TI/Chipcon SoCs. The micros on the cc2430 and cc2530 are both 8051 derivatives, so we use the Small Device C Compiler to build embedded images. Both ports provide solid support for code banking with SDCC, allowing us to build images with a code size of up to 128KB for the sensinodes and 256KB for cc2530s.
 
-If you are doing academic work and you wish to reference our work, this is the paper to cite:
+If you are doing academic work and you wish to reference our work, [this is the paper](http://www.spd.gr/bibtexbrowser.php?key=Oikonomou-2011-2-pwsn&bib=geo.bib%253Bauthors.bib) to cite:
 
 > George Oikonomou and Iain Phillips, "[Experiences from Porting the Contiki Operating System to a Popular Hardware Platform](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=5982222)," in Proc. 2011 International Conference on Distributed Computing in Sensor Systems and Workshops (DCOSS), Barcelona, Spain, June 2011.
 
