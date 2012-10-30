@@ -14,7 +14,7 @@ If you are doing academic work and you wish to reference our work, [this is the 
 ## Branches
 This repository hosts the following branches:
 
- * **master**: This tracks master from the Contiki Sourceforge repo
+ * **master**: This tracks master from the [contiki-os/contiki](https://github.com/contiki-os/contiki).
  * **cc-ports**: Branch hosting all ports for cc2x30-based devices. This includes cc2530 and Sensinode. This is the default branch. 
  * **sensinode**: Sensinode port (Former default branch. Once branch cc-ports goes live, this one will freeze)
  * **cc2530**: cc2530 port (Once branch cc-ports goes live, this one will freeze)
