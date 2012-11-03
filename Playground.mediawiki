@@ -1,4 +1,4 @@
-The Flash size on SoCs supported by Contiki is either 256KB (cc253x) or 128KB (Sensinode). As discussed in the [[8051-Memory-Spaces | Understanding 8051 Memory Spaces]] guide, the flash is mapped to the CODE memory space, which is 16 bits wide and can therefore only address up to 64KB.
+The Flash size on SoCs supported by Contiki is either 256KB (cc253x) or 128KB (Sensinode). As discussed in the [[8051-Memory-Spaces | Understanding 8051 Memory Spaces]] guide, the flash is mapped to the CODE memory space, which is 16 bits wide and can therefore only address up to 64KB. [[#More Reading]]
 
 When our firmware's code footprint is lower than 64KB, banking is irrelevant, since the entire program memory can be addressed by the CODE memory space without any tricks. When the footprint exceeds this 64KB threshold, in order to address the entire flash, the 8051 uses a technique called Code Banking.
 
