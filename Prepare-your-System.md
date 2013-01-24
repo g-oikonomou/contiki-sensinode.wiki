@@ -1,4 +1,4 @@
-This guide is cloned on the [contiki wiki](http://www.sics.se/contiki/wiki/index.php/8051_REquirements). In case of conflicting information, the Contiki wiki wins. Please contact me and let me know about the issue.
+A more up-to-date version of this guide can be found on the [contiki wiki](https://github.com/contiki-os/contiki/wiki/8051-Based-Platforms). In case of conflicting information, the Contiki wiki wins.
 
 In order to compile contiki, you need a version of the SDCC compiler. Unfortunately, the binary packages don't contain all the libraries we need so you will have to compile SDCC from sources.
 
