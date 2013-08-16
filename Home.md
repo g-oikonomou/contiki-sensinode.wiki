@@ -68,5 +68,3 @@ If you want to contribute to this porting effort, here's a list of things you mi
   * SmartRF serial flash
 
 The best way to contribute code is by putting it in a public repository, somewhere I can fetch from. Then send me an e-mail with repo and branch details.
-
-[Next: Prepare your system](wiki/Prepare-your-System)
