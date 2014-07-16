@@ -19,6 +19,4 @@ This repository hosts the following branches:
  * **sensinode**: Sensinode port (Former default branch. Once branch cc-ports goes live, this one will freeze)
  * **cc2530**: cc2530 port (Once branch cc-ports goes live, this one will freeze)
 
-The repository also hosts branches **uip6-mcast** and **mcast-forward**. These branches both host an implementation which extends Contiki's uIPv6 engine to provide multicast support. It's fundamentally the same implementation but one of them is a slightly newer version.
-
 More details can be found in the official [contiki wiki](https://github.com/contiki-os/contiki/wiki/8051-Based-Platforms)
